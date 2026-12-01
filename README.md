@@ -68,6 +68,7 @@ npx vercel@latest deploy --prod
 | `NEXT_PUBLIC_LAB_ENV` | 浏览器可见环境标签 |
 | `NEXT_PUBLIC_BUILD_STAMP` | 构建标记 |
 | `NEXT_PUBLIC_SITE_URL` | canonical / OG 的绝对 URL |
+| `NEXT_PUBLIC_GIT_COMMIT_SHA` | 非 Git 触发部署时，显式绑定源码提交 SHA（公开值） |
 | `AUTH_SECRET` | 会话 Cookie 的 HMAC 密钥 |
 | `CRON_SECRET` | 平台 Cron 的 Bearer 密钥 |
 | `REVALIDATE_SECRET` | 按路径/标签失效接口的 Bearer 密钥 |
