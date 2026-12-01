@@ -123,6 +123,25 @@ AI_GATEWAY_API_KEY
 | `/actions`、`/protected`、`/login` | Server Action、签名 Cookie、Proxy 门禁 |
 | `/redirect/source`、`/rewrite/source`、`/vercel-redirect`、`/proxy-redirect`、`/proxy-rewrite` | 四种跳转/重写路径 |
 
+## 迁移实测（2026-12-01）
+
+同一份应用、同一套 68 个自动探针，先在 Vercel Production 建源基线，再迁到 EdgeOne Makers：
+
+| 平台 | PASS | DIFF | GAP | SKIP | 说明 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Vercel `dpl_4PkXYiNqWUfkNqCmzCafXddTW4c8` | 62 | 1 | 0 | 5 | 唯一 DIFF 是 `after()` 状态查询跨实例 |
+| Makers `makers-jnc08zfnrt60` / `dpcea89nvkrz` | 47 | 11 | 5 | 5 | Node 24.11.1，mainland |
+
+5 个 GAP：
+
+1. 未知 slug 返回 **200 软 404**，不是 404；
+2. `runtime="edge"` 的 App Route 在 Makers 返回 **500**；
+3. `revalidatePath` 不清理 **EdgeOne CDN 缓存**，按路径失效不立即生效；
+4. `unstable_cache` 在同一实例连续读取仍不复用，运行时缓存需外置；
+5. 没有 `VERCEL_*` 系统变量，目标用 `eo-pages-deployment-id`、`eo-log-uuid`、`x-cube-request-id` 等替代。
+
+完整逐项证据、DIFF 处理建议与 15 个控制台核对项见 [MIGRATION-REPORT.md](MIGRATION-REPORT.md)。
+
 ## 基线文件
 
 `baseline-vercel.json` 是本次 Vercel Production 的源基线，包含：

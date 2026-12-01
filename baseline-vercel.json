@@ -1,29 +1,29 @@
 {
   "schemaVersion": "capability-lab/v1",
   "app": "vercel-capability-lab",
-  "capturedAt": "2026-12-01T09:00:51.515Z",
+  "capturedAt": "2026-12-01T09:21:01.371Z",
   "identity": {
     "app": "vercel-capability-lab",
     "platform": "vercel",
     "environment": "production",
-    "deploymentId": "dpl_4pGD9gB8H1kXC99W5usfG6czCniZ",
+    "deploymentId": "dpl_4PkXYiNqWUfkNqCmzCafXddTW4c8",
     "region": "iad1",
-    "commit": "",
-    "branch": "",
-    "repo": "",
+    "commit": "192f37f27b229d237edda4157562b2d7ba267509",
+    "branch": "main",
+    "repo": "vercel-capability-lab",
     "productionUrl": "vercel-capability-lab-two.vercel.app",
-    "deploymentUrl": "vercel-capability-hhhezcwcw-cmg-a6ae.vercel.app",
+    "deploymentUrl": "vercel-capability-kr4c9h6um-cmg-a6ae.vercel.app",
     "host": "vercel-capability-lab-two.vercel.app",
     "protocol": "https",
     "country": "HK",
-    "requestId": "hkg1::t26g4-1796115581874-8d28b9635850",
+    "requestId": "hkg1::9mc84-1796116791011-9c6f426a1d12",
     "node": "v24.22.3",
     "nextRuntime": "nodejs",
     "label": "vercel-prod",
     "publicLabel": "vercel-prod",
     "buildStamp": "vercel-20261201",
-    "instrumentationLoadedAt": "2026-12-01T08:59:40.485Z",
-    "capturedAt": "2026-12-01T08:59:42.224Z"
+    "instrumentationLoadedAt": "2026-12-01T09:19:49.732Z",
+    "capturedAt": "2026-12-01T09:19:51.142Z"
   },
   "results": {
     "delivery.static-asset": {
@@ -72,8 +72,8 @@
         "cacheControl": "public, max-age=0, must-revalidate",
         "etag": "\"a75df646eb5efd2106469558ae566b42\""
       },
-      "durationMs": 1508,
-      "at": "2026-12-01T08:59:42.787Z"
+      "durationMs": 476,
+      "at": "2026-12-01T09:19:51.775Z"
     },
     "delivery.immutable-asset": {
       "id": "delivery.immutable-asset",
@@ -106,8 +106,8 @@
         "url": "/_next/static/immutable/chunks/1z58_19alccse.js",
         "cacheControl": "public,max-age=31536000,immutable"
       },
-      "durationMs": 701,
-      "at": "2026-12-01T08:59:44.480Z"
+      "durationMs": 750,
+      "at": "2026-12-01T09:19:52.296Z"
     },
     "delivery.etag-304": {
       "id": "delivery.etag-304",
@@ -133,8 +133,8 @@
         "etag": "\"a75df646eb5efd2106469558ae566b42\"",
         "secondStatus": 304
       },
-      "durationMs": 141,
-      "at": "2026-12-01T08:59:45.286Z"
+      "durationMs": 96,
+      "at": "2026-12-01T09:19:53.130Z"
     },
     "delivery.range-request": {
       "id": "delivery.range-request",
@@ -175,8 +175,8 @@
         "contentRange": "bytes 0-99/456428",
         "bytes": 100
       },
-      "durationMs": 77,
-      "at": "2026-12-01T08:59:45.477Z"
+      "durationMs": 84,
+      "at": "2026-12-01T09:19:53.280Z"
     },
     "delivery.compression": {
       "id": "delivery.compression",
@@ -209,8 +209,8 @@
         "encoding": "br",
         "bytes": 32768
       },
-      "durationMs": 516,
-      "at": "2026-12-01T08:59:45.600Z"
+      "durationMs": 375,
+      "at": "2026-12-01T09:19:53.408Z"
     },
     "delivery.http-protocol": {
       "id": "delivery.http-protocol",
@@ -229,7 +229,7 @@
         "protocol": "h2"
       },
       "durationMs": 0,
-      "at": "2026-12-01T08:59:46.240Z"
+      "at": "2026-12-01T09:19:53.826Z"
     },
     "delivery.tls": {
       "id": "delivery.tls",
@@ -255,13 +255,13 @@
         "protocol": "https:",
         "hsts": "max-age=63072000; includeSubDomains; preload"
       },
-      "durationMs": 405,
-      "at": "2026-12-01T08:59:46.284Z"
+      "durationMs": 475,
+      "at": "2026-12-01T09:19:54.033Z"
     },
     "delivery.static-page": {
       "id": "delivery.static-page",
       "status": "pass",
-      "summary": "静态页面构建戳 2026-12-01T08:59:07.747Z",
+      "summary": "静态页面构建戳 2026-12-01T09:17:43.143Z",
       "checks": [
         {
           "name": "HTTP 状态",
@@ -274,14 +274,14 @@
           "name": "构建戳存在",
           "ok": true,
           "expected": "存在",
-          "actual": "2026-12-01T08:59:07.747Z",
+          "actual": "2026-12-01T09:17:43.143Z",
           "required": true
         },
         {
           "name": "两次一致",
           "ok": true,
           "expected": "相同构建戳",
-          "actual": "2026-12-01T08:59:07.747Z / 2026-12-01T08:59:07.747Z",
+          "actual": "2026-12-01T09:17:43.143Z / 2026-12-01T09:17:43.143Z",
           "required": true
         },
         {
@@ -293,13 +293,14 @@
         }
       ],
       "observations": {
-        "stampA": "2026-12-01T08:59:07.747Z",
-        "stampB": "2026-12-01T08:59:07.747Z",
+        "stampA": "2026-12-01T09:17:43.143Z",
+        "stampB": "2026-12-01T09:17:43.143Z",
         "xVercelCache": "HIT",
-        "xNextjsCache": ""
+        "xNextjsCache": "",
+        "edgeCache": ""
       },
-      "durationMs": 371,
-      "at": "2026-12-01T08:59:46.802Z"
+      "durationMs": 390,
+      "at": "2026-12-01T09:19:54.552Z"
     },
     "delivery.next-headers": {
       "id": "delivery.next-headers",
@@ -331,8 +332,8 @@
       "observations": {
         "value": "next-config"
       },
-      "durationMs": 565,
-      "at": "2026-12-01T08:59:47.434Z"
+      "durationMs": 678,
+      "at": "2026-12-01T09:19:54.982Z"
     },
     "delivery.next-redirect": {
       "id": "delivery.next-redirect",
@@ -372,8 +373,8 @@
         "redirected": true,
         "path": "/redirect/target"
       },
-      "durationMs": 621,
-      "at": "2026-12-01T08:59:48.041Z"
+      "durationMs": 699,
+      "at": "2026-12-01T09:19:55.774Z"
     },
     "delivery.next-rewrite": {
       "id": "delivery.next-rewrite",
@@ -410,11 +411,11 @@
           "marker": "NEXT_CONFIG_REWRITE_TARGET",
           "path": "/rewrite/source",
           "query": {},
-          "timestamp": "2026-12-01T08:59:49.040Z"
+          "timestamp": "2026-12-01T09:19:56.826Z"
         }
       },
-      "durationMs": 305,
-      "at": "2026-12-01T08:59:48.791Z"
+      "durationMs": 354,
+      "at": "2026-12-01T09:19:56.521Z"
     },
     "delivery.vercel-redirect": {
       "id": "delivery.vercel-redirect",
@@ -454,8 +455,8 @@
         "redirected": true,
         "path": "/redirect/target"
       },
-      "durationMs": 176,
-      "at": "2026-12-01T08:59:49.138Z"
+      "durationMs": 153,
+      "at": "2026-12-01T09:19:56.918Z"
     },
     "delivery.vercel-headers": {
       "id": "delivery.vercel-headers",
@@ -480,8 +481,8 @@
       "observations": {
         "value": "vercel-json"
       },
-      "durationMs": 505,
-      "at": "2026-12-01T08:59:49.357Z"
+      "durationMs": 521,
+      "at": "2026-12-01T09:19:57.112Z"
     },
     "delivery.image": {
       "id": "delivery.image",
@@ -540,8 +541,8 @@
         "bytes": 15005,
         "directNextImageStatus": 200
       },
-      "durationMs": 885,
-      "at": "2026-12-01T08:59:49.909Z"
+      "durationMs": 901,
+      "at": "2026-12-01T09:19:57.688Z"
     },
     "delivery.og": {
       "id": "delivery.og",
@@ -582,8 +583,8 @@
         "contentType": "image/png",
         "bytes": 40349
       },
-      "durationMs": 1277,
-      "at": "2026-12-01T08:59:50.834Z"
+      "durationMs": 1228,
+      "at": "2026-12-01T09:19:58.631Z"
     },
     "delivery.metadata": {
       "id": "delivery.metadata",
@@ -640,8 +641,8 @@
         "canonicalHost": "vercel-capability-lab-two.vercel.app",
         "twitter": "summary_large_image"
       },
-      "durationMs": 652,
-      "at": "2026-12-01T08:59:52.169Z"
+      "durationMs": 571,
+      "at": "2026-12-01T09:19:59.902Z"
     },
     "delivery.metadata-routes": {
       "id": "delivery.metadata-routes",
@@ -703,8 +704,8 @@
         "robotsStatus": 200,
         "manifestName": "Vercel Capability Lab"
       },
-      "durationMs": 526,
-      "at": "2026-12-01T08:59:53.132Z"
+      "durationMs": 366,
+      "at": "2026-12-01T09:20:00.515Z"
     },
     "delivery.next-script": {
       "id": "delivery.next-script",
@@ -722,8 +723,8 @@
       "observations": {
         "loaded": true
       },
-      "durationMs": 0,
-      "at": "2026-12-01T08:59:53.766Z"
+      "durationMs": 1,
+      "at": "2026-12-01T09:20:00.930Z"
     },
     "delivery.analytics": {
       "id": "delivery.analytics",
@@ -757,8 +758,8 @@
         "tag": false,
         "globalPresent": true
       },
-      "durationMs": 77,
-      "at": "2026-12-01T08:59:53.874Z"
+      "durationMs": 83,
+      "at": "2026-12-01T09:20:00.998Z"
     },
     "delivery.speed-insights": {
       "id": "delivery.speed-insights",
@@ -792,13 +793,13 @@
         "tag": false,
         "globalPresent": true
       },
-      "durationMs": 66,
-      "at": "2026-12-01T08:59:53.991Z"
+      "durationMs": 63,
+      "at": "2026-12-01T09:20:01.122Z"
     },
     "render.ssr": {
       "id": "render.ssr",
       "status": "pass",
-      "summary": "SSR 渲染时间 2026-12-01T08:59:54.497Z → 2026-12-01T08:59:54.900Z",
+      "summary": "SSR 渲染时间 2026-12-01T09:20:01.577Z → 2026-12-01T09:20:02.138Z",
       "checks": [
         {
           "name": "HTTP 状态",
@@ -811,14 +812,14 @@
           "name": "SSR 时间戳",
           "ok": true,
           "expected": "存在",
-          "actual": "2026-12-01T08:59:54.497Z",
+          "actual": "2026-12-01T09:20:01.577Z",
           "required": true
         },
         {
           "name": "两次不同",
           "ok": true,
           "expected": "每次请求重新渲染",
-          "actual": "2026-12-01T08:59:54.497Z / 2026-12-01T08:59:54.900Z",
+          "actual": "2026-12-01T09:20:01.577Z / 2026-12-01T09:20:02.138Z",
           "required": true
         },
         {
@@ -830,17 +831,17 @@
         }
       ],
       "observations": {
-        "first": "2026-12-01T08:59:54.497Z",
-        "second": "2026-12-01T08:59:54.900Z",
+        "first": "2026-12-01T09:20:01.577Z",
+        "second": "2026-12-01T09:20:02.138Z",
         "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate"
       },
-      "durationMs": 864,
-      "at": "2026-12-01T08:59:54.098Z"
+      "durationMs": 988,
+      "at": "2026-12-01T09:20:01.227Z"
     },
     "render.isr": {
       "id": "render.isr",
       "status": "pass",
-      "summary": "ISR 2026-12-01T08:59:08.262Z → 2026-12-01T08:59:08.262Z → 2026-12-01T08:59:57.173Z",
+      "summary": "ISR 2026-12-01T09:17:43.575Z → 2026-12-01T09:17:43.575Z → 2026-12-01T09:20:04.281Z",
       "checks": [
         {
           "name": "HTTP 状态",
@@ -853,7 +854,7 @@
           "name": "ISR 时间戳",
           "ok": true,
           "expected": "存在",
-          "actual": "2026-12-01T08:59:08.262Z",
+          "actual": "2026-12-01T09:17:43.575Z",
           "required": true
         },
         {
@@ -867,46 +868,49 @@
           "name": "失效后更新",
           "ok": true,
           "expected": "第三次变化",
-          "actual": "2026-12-01T08:59:08.262Z → 2026-12-01T08:59:57.173Z",
+          "actual": "2026-12-01T09:17:43.575Z → 2026-12-01T09:20:04.281Z",
           "required": true
         },
         {
           "name": "缓存响应头",
           "ok": true,
-          "expected": "存在 x-vercel-cache/x-nextjs-cache",
+          "expected": "存在平台缓存标记",
           "actual": "PRERENDER",
           "required": false
         }
       ],
       "observations": {
-        "first": "2026-12-01T08:59:08.262Z",
-        "second": "2026-12-01T08:59:08.262Z",
-        "third": "2026-12-01T08:59:57.173Z",
+        "first": "2026-12-01T09:17:43.575Z",
+        "second": "2026-12-01T09:17:43.575Z",
+        "third": "2026-12-01T09:20:04.281Z",
         "cacheHitWithinWindow": true,
         "revalidateStatus": 200,
         "xVercelCache": "PRERENDER",
-        "xNextjsCache": ""
+        "xNextjsCache": "",
+        "edgeCache": "",
+        "age": "0",
+        "cacheControl": "public, max-age=0, must-revalidate"
       },
-      "durationMs": 2459,
-      "at": "2026-12-01T08:59:55.006Z"
+      "durationMs": 2297,
+      "at": "2026-12-01T09:20:02.259Z"
     },
     "cache.unstable-cache": {
       "id": "cache.unstable-cache",
       "status": "pass",
-      "summary": "unstable_cache 2026-12-01T08:59:57.858Z → 2026-12-01T08:59:57.858Z → 2026-12-01T08:59:59.334Z",
+      "summary": "unstable_cache 2026-12-01T09:20:04.941Z → 2026-12-01T09:20:04.941Z → 2026-12-01T09:20:06.731Z",
       "checks": [
         {
           "name": "首次读取",
           "ok": true,
           "expected": "200 + cachedAt",
-          "actual": "2026-12-01T08:59:57.858Z",
+          "actual": "2026-12-01T09:20:04.941Z",
           "required": true
         },
         {
           "name": "缓存复用",
           "ok": true,
           "expected": "同一 token 两次相同",
-          "actual": "2026-12-01T08:59:57.858Z / 2026-12-01T08:59:57.858Z",
+          "actual": "2026-12-01T09:20:04.941Z / 2026-12-01T09:20:04.941Z",
           "required": true
         },
         {
@@ -920,7 +924,7 @@
           "name": "标签失效",
           "ok": true,
           "expected": "失效后最终读取发生变化",
-          "actual": "2026-12-01T08:59:57.858Z → 2026-12-01T08:59:59.334Z",
+          "actual": "2026-12-01T09:20:04.941Z → 2026-12-01T09:20:06.731Z",
           "required": true
         },
         {
@@ -932,22 +936,22 @@
         }
       ],
       "observations": {
-        "token": "7fb348b6-7f6a-4659-9fab-b15a046dcb24",
-        "first": "2026-12-01T08:59:57.858Z",
-        "second": "2026-12-01T08:59:57.858Z",
-        "third": "2026-12-01T08:59:59.334Z",
+        "token": "8e196736-309e-4c38-8881-cc0971353971",
+        "first": "2026-12-01T09:20:04.941Z",
+        "second": "2026-12-01T09:20:04.941Z",
+        "third": "2026-12-01T09:20:06.731Z",
         "series": [
-          "2026-12-01T08:59:59.334Z"
+          "2026-12-01T09:20:06.731Z"
         ],
         "revalidateStatus": 200
       },
-      "durationMs": 1880,
-      "at": "2026-12-01T08:59:57.538Z"
+      "durationMs": 2158,
+      "at": "2026-12-01T09:20:04.597Z"
     },
     "render.streaming-page": {
       "id": "render.streaming-page",
       "status": "pass",
-      "summary": "流式 SSR：2 块，首块 404ms，总 1554ms",
+      "summary": "流式 SSR：2 块，首块 402ms，总 1607ms",
       "checks": [
         {
           "name": "HTTP 状态",
@@ -974,18 +978,18 @@
           "name": "首块提前",
           "ok": true,
           "expected": "< 1500ms",
-          "actual": "404ms",
+          "actual": "402ms",
           "required": false
         }
       ],
       "observations": {
         "chunks": 2,
-        "firstChunkMs": 404,
-        "totalMs": 1554,
+        "firstChunkMs": 402,
+        "totalMs": 1607,
         "contentType": "text/html; charset=utf-8"
       },
-      "durationMs": 1556,
-      "at": "2026-12-01T08:59:59.476Z"
+      "durationMs": 1607,
+      "at": "2026-12-01T09:20:06.796Z"
     },
     "render.dynamic-route": {
       "id": "render.dynamic-route",
@@ -1010,8 +1014,8 @@
       "observations": {
         "slug": "hello"
       },
-      "durationMs": 641,
-      "at": "2026-12-01T09:00:01.094Z"
+      "durationMs": 705,
+      "at": "2026-12-01T09:20:08.450Z"
     },
     "render.catch-all": {
       "id": "render.catch-all",
@@ -1036,8 +1040,8 @@
       "observations": {
         "path": "a/b/c"
       },
-      "durationMs": 406,
-      "at": "2026-12-01T09:00:01.834Z"
+      "durationMs": 408,
+      "at": "2026-12-01T09:20:09.198Z"
     },
     "render.not-found": {
       "id": "render.not-found",
@@ -1062,8 +1066,8 @@
       "observations": {
         "status": 404
       },
-      "durationMs": 416,
-      "at": "2026-12-01T09:00:02.311Z"
+      "durationMs": 337,
+      "at": "2026-12-01T09:20:09.648Z"
     },
     "render.error-boundary": {
       "id": "render.error-boundary",
@@ -1106,8 +1110,8 @@
         "iframeReadable": true,
         "boundaryText": "Capability Lab\nVercel → EdgeOne\n打开控制台\n\nAPPLICATION ERROR BOUNDARY\n\nCAP_ERROR_BOUNDARY\n\n页面渲染抛出了异常，错误边界接管了渲染。生产环境通常只显示 digest；只要这段文案与 500 状态同时存在，就说明应用自己的错误边界仍然生效。\n\ndigest: 2508039470\n\n重试\n返回控制台\nVercel Capability Lab · 迁移验证样板\n控制台\n渲染样例\nServer Ac"
       },
-      "durationMs": 987,
-      "at": "2026-12-01T09:00:02.768Z"
+      "durationMs": 2029,
+      "at": "2026-12-01T09:20:10.027Z"
     },
     "render.draft-mode": {
       "id": "render.draft-mode",
@@ -1147,8 +1151,8 @@
         "enableStatus": 200,
         "disableStatus": 200
       },
-      "durationMs": 1732,
-      "at": "2026-12-01T09:00:03.801Z"
+      "durationMs": 1669,
+      "at": "2026-12-01T09:20:12.525Z"
     },
     "render.server-action": {
       "id": "render.server-action",
@@ -1182,8 +1186,8 @@
         "finalUrl": "https://vercel-capability-lab-two.vercel.app/actions?action=ok",
         "status": 200
       },
-      "durationMs": 1101,
-      "at": "2026-12-01T09:00:05.600Z"
+      "durationMs": 1233,
+      "at": "2026-12-01T09:20:14.277Z"
     },
     "render.cookies": {
       "id": "render.cookies",
@@ -1251,10 +1255,10 @@
           "cap_http_only",
           "cap_public"
         ],
-        "documentCookie": "cap_variant=b; cap_action=ok; cap_public=public-value; cap_tenant=initech"
+        "documentCookie": "cap_variant=b; cap_tenant=initech; cap_action=ok; cap_public=public-value"
       },
-      "durationMs": 781,
-      "at": "2026-12-01T09:00:06.747Z"
+      "durationMs": 766,
+      "at": "2026-12-01T09:20:15.553Z"
     },
     "functions.node-runtime": {
       "id": "functions.node-runtime",
@@ -1286,17 +1290,17 @@
           "name": "实例标识",
           "ok": true,
           "expected": "存在",
-          "actual": "d04f6f01-230c-4a1d-b5aa-c3e8081fc713",
+          "actual": "3f75cc67-3477-4046-9884-f56bf288065a",
           "required": true
         }
       ],
       "observations": {
         "node": "v24.22.3",
         "runtime": "nodejs",
-        "instanceId": "d04f6f01-230c-4a1d-b5aa-c3e8081fc713"
+        "instanceId": "3f75cc67-3477-4046-9884-f56bf288065a"
       },
-      "durationMs": 337,
-      "at": "2026-12-01T09:00:07.569Z"
+      "durationMs": 385,
+      "at": "2026-12-01T09:20:16.360Z"
     },
     "functions.env-vars": {
       "id": "functions.env-vars",
@@ -1366,8 +1370,8 @@
           "aiGateway": false
         }
       },
-      "durationMs": 490,
-      "at": "2026-12-01T09:00:07.951Z"
+      "durationMs": 478,
+      "at": "2026-12-01T09:20:16.787Z"
     },
     "functions.vercel-metadata": {
       "id": "functions.vercel-metadata",
@@ -1392,7 +1396,7 @@
           "name": "VERCEL_DEPLOYMENT_ID",
           "ok": true,
           "expected": "存在",
-          "actual": "dpl_4pGD9gB8H1kXC99W5usfG6czCniZ",
+          "actual": "dpl_4PkXYiNqWUfkNqCmzCafXddTW4c8",
           "required": true
         },
         {
@@ -1413,19 +1417,19 @@
       "observations": {
         "platform": "vercel",
         "environment": "production",
-        "deploymentId": "dpl_4pGD9gB8H1kXC99W5usfG6czCniZ",
+        "deploymentId": "dpl_4PkXYiNqWUfkNqCmzCafXddTW4c8",
         "region": "iad1",
-        "commit": "",
-        "branch": "",
-        "repo": ""
+        "commit": "192f37f27b229d237edda4157562b2d7ba267509",
+        "branch": "main",
+        "repo": "vercel-capability-lab"
       },
-      "durationMs": 406,
-      "at": "2026-12-01T09:00:08.483Z"
+      "durationMs": 340,
+      "at": "2026-12-01T09:20:17.326Z"
     },
     "functions.request-headers": {
       "id": "functions.request-headers",
       "status": "pass",
-      "summary": "Host vercel-capability-lab-two.vercel.app / IP 43.132.141.31",
+      "summary": "Host vercel-capability-lab-two.vercel.app / IP 43.132.141.15",
       "checks": [
         {
           "name": "HTTP 状态",
@@ -1452,7 +1456,7 @@
           "name": "客户端 IP 链",
           "ok": true,
           "expected": "x-forwarded-for / x-real-ip",
-          "actual": "43.132.141.31",
+          "actual": "43.132.141.15",
           "required": true
         },
         {
@@ -1522,10 +1526,10 @@
           "x-vercel-sc-host",
           "x-vercel-sc-protocol"
         ],
-        "ip": "43.132.141.31"
+        "ip": "43.132.141.15"
       },
-      "durationMs": 458,
-      "at": "2026-12-01T09:00:08.941Z"
+      "durationMs": 559,
+      "at": "2026-12-01T09:20:17.737Z"
     },
     "functions.body-json": {
       "id": "functions.body-json",
@@ -1564,8 +1568,8 @@
       "observations": {
         "bytes": 49
       },
-      "durationMs": 611,
-      "at": "2026-12-01T09:00:09.441Z"
+      "durationMs": 491,
+      "at": "2026-12-01T09:20:18.408Z"
     },
     "functions.body-form": {
       "id": "functions.body-form",
@@ -1600,8 +1604,8 @@
           "b": "two"
         }
       },
-      "durationMs": 561,
-      "at": "2026-12-01T09:00:10.104Z"
+      "durationMs": 440,
+      "at": "2026-12-01T09:20:18.947Z"
     },
     "functions.multipart": {
       "id": "functions.multipart",
@@ -1634,8 +1638,8 @@
         "size": 65536,
         "sha256": "4b640d85ab3ba30fd02c9fc9db4a8928f416322ad27022ea58a65aaee68a4df2"
       },
-      "durationMs": 1139,
-      "at": "2026-12-01T09:00:10.742Z"
+      "durationMs": 1214,
+      "at": "2026-12-01T09:20:19.452Z"
     },
     "functions.body-limit": {
       "id": "functions.body-limit",
@@ -1666,10 +1670,10 @@
       ],
       "observations": {
         "status": 413,
-        "body": "Request Entity Too Large\n\nFUNCTION_PAYLOAD_TOO_LARGE\n\nhkg1::j9tft-1796115612096-54c6527498a6\n"
+        "body": "Request Entity Too Large\n\nFUNCTION_PAYLOAD_TOO_LARGE\n\nhkg1::sh275-1796116820899-7ad8d8e0f605\n"
       },
-      "durationMs": 900,
-      "at": "2026-12-01T09:00:11.938Z"
+      "durationMs": 847,
+      "at": "2026-12-01T09:20:20.753Z"
     },
     "functions.large-response": {
       "id": "functions.large-response",
@@ -1703,13 +1707,13 @@
         "contentLength": "",
         "encoding": "br"
       },
-      "durationMs": 419,
-      "at": "2026-12-01T09:00:12.911Z"
+      "durationMs": 478,
+      "at": "2026-12-01T09:20:21.664Z"
     },
     "functions.max-duration": {
       "id": "functions.max-duration",
       "status": "pass",
-      "summary": "2.5 秒接口耗时 2850ms",
+      "summary": "2.5 秒接口耗时 2854ms",
       "checks": [
         {
           "name": "HTTP 状态",
@@ -1722,7 +1726,7 @@
           "name": "实际耗时",
           "ok": true,
           "expected": ">= 2200ms",
-          "actual": "2850ms",
+          "actual": "2854ms",
           "required": true
         },
         {
@@ -1741,11 +1745,11 @@
         }
       ],
       "observations": {
-        "elapsed": 2850,
+        "elapsed": 2854,
         "sleptMs": 2500
       },
-      "durationMs": 2850,
-      "at": "2026-12-01T09:00:13.376Z"
+      "durationMs": 2854,
+      "at": "2026-12-01T09:20:22.245Z"
     },
     "functions.background-after": {
       "id": "functions.background-after",
@@ -1763,7 +1767,7 @@
           "name": "任务 ID",
           "ok": true,
           "expected": "存在",
-          "actual": "97a3acaa-0e0a-4444-826e-a2030137e4ca",
+          "actual": "8921ce4c-269b-40a8-b8c2-a16d72d238ec",
           "required": true
         },
         {
@@ -1777,37 +1781,37 @@
           "name": "状态实例",
           "ok": false,
           "expected": "轮询命中同一实例",
-          "actual": "a211cd2f-4686-42ca-8978-102bcf0e8899 → d04f6f01-230c-4a1d-b5aa-c3e8081fc713",
+          "actual": "d069ec83-b9a4-48c8-b92b-c5333bc14bca → 3f75cc67-3477-4046-9884-f56bf288065a",
           "required": false
         },
         {
           "name": "after 回调完成",
           "ok": false,
           "expected": "轮询到 completedAt",
-          "actual": "{\"ok\":false,\"found\":false,\"id\":\"97a3acaa-0e0a-4444-826e-a2030137e4ca\",\"instanceId\":\"d04f6f01-230c-4a1d-b5aa-c3e8081fc713\"}",
+          "actual": "{\"ok\":false,\"found\":false,\"id\":\"8921ce4c-269b-40a8-b8c2-a16d72d238ec\",\"instanceId\":\"3f75cc67-3477-4046-9884-f56bf288065a\"}",
           "required": false
         }
       ],
       "observations": {
-        "id": "97a3acaa-0e0a-4444-826e-a2030137e4ca",
+        "id": "8921ce4c-269b-40a8-b8c2-a16d72d238ec",
         "completed": false,
-        "createdInstance": "a211cd2f-4686-42ca-8978-102bcf0e8899",
-        "statusInstance": "d04f6f01-230c-4a1d-b5aa-c3e8081fc713",
+        "createdInstance": "d069ec83-b9a4-48c8-b92b-c5333bc14bca",
+        "statusInstance": "3f75cc67-3477-4046-9884-f56bf288065a",
         "sameInstance": false,
         "lastStatus": {
           "ok": false,
           "found": false,
-          "id": "97a3acaa-0e0a-4444-826e-a2030137e4ca",
-          "instanceId": "d04f6f01-230c-4a1d-b5aa-c3e8081fc713"
+          "id": "8921ce4c-269b-40a8-b8c2-a16d72d238ec",
+          "instanceId": "3f75cc67-3477-4046-9884-f56bf288065a"
         }
       },
-      "durationMs": 16325,
-      "at": "2026-12-01T09:00:16.268Z"
+      "durationMs": 15861,
+      "at": "2026-12-01T09:20:25.146Z"
     },
     "functions.stream-api": {
       "id": "functions.stream-api",
       "status": "pass",
-      "summary": "ReadableStream 5 块，首块 440ms，总 1063ms",
+      "summary": "ReadableStream 5 块，首块 421ms，总 1026ms",
       "checks": [
         {
           "name": "HTTP 状态",
@@ -1840,16 +1844,16 @@
       ],
       "observations": {
         "chunks": 5,
-        "firstChunkMs": 440,
-        "totalMs": 1063
+        "firstChunkMs": 421,
+        "totalMs": 1026
       },
-      "durationMs": 1063,
-      "at": "2026-12-01T09:00:32.637Z"
+      "durationMs": 1026,
+      "at": "2026-12-01T09:20:41.058Z"
     },
     "functions.sse": {
       "id": "functions.sse",
       "status": "pass",
-      "summary": "SSE 4 个 tick，828ms",
+      "summary": "SSE 4 个 tick，827ms",
       "checks": [
         {
           "name": "HTTP 状态",
@@ -1883,10 +1887,10 @@
       "observations": {
         "ticks": 4,
         "chunks": 5,
-        "totalMs": 828
+        "totalMs": 827
       },
-      "durationMs": 829,
-      "at": "2026-12-01T09:00:33.755Z"
+      "durationMs": 827,
+      "at": "2026-12-01T09:20:42.273Z"
     },
     "functions.cors": {
       "id": "functions.cors",
@@ -1928,8 +1932,8 @@
         "allowMethods": "GET, POST, OPTIONS",
         "getOrigin": "*"
       },
-      "durationMs": 795,
-      "at": "2026-12-01T09:00:34.634Z"
+      "durationMs": 845,
+      "at": "2026-12-01T09:20:43.213Z"
     },
     "functions.webhook-hmac": {
       "id": "functions.webhook-hmac",
@@ -1969,8 +1973,8 @@
         "goodStatus": 200,
         "badStatus": 401
       },
-      "durationMs": 841,
-      "at": "2026-12-01T09:00:35.502Z"
+      "durationMs": 764,
+      "at": "2026-12-01T09:20:44.101Z"
     },
     "functions.status-code": {
       "id": "functions.status-code",
@@ -1995,8 +1999,8 @@
       "observations": {
         "status": 418
       },
-      "durationMs": 418,
-      "at": "2026-12-01T09:00:36.441Z"
+      "durationMs": 339,
+      "at": "2026-12-01T09:20:44.907Z"
     },
     "functions.error-500": {
       "id": "functions.error-500",
@@ -2021,8 +2025,8 @@
       "observations": {
         "status": 500
       },
-      "durationMs": 354,
-      "at": "2026-12-01T09:00:36.901Z"
+      "durationMs": 438,
+      "at": "2026-12-01T09:20:45.311Z"
     },
     "functions.cron-auth": {
       "id": "functions.cron-auth",
@@ -2055,13 +2059,13 @@
         "unauthorizedStatus": 401,
         "authorizedStatus": 200
       },
-      "durationMs": 830,
-      "at": "2026-12-01T09:00:37.301Z"
+      "durationMs": 865,
+      "at": "2026-12-01T09:20:45.875Z"
     },
     "functions.instrumentation": {
       "id": "functions.instrumentation",
       "status": "pass",
-      "summary": "Instrumentation 启动于 2026-12-01T08:59:56.223Z",
+      "summary": "Instrumentation 启动于 2026-12-01T09:19:11.998Z",
       "checks": [
         {
           "name": "HTTP 状态",
@@ -2074,15 +2078,15 @@
           "name": "register() 执行",
           "ok": true,
           "expected": "存在启动时间",
-          "actual": "2026-12-01T08:59:56.223Z",
+          "actual": "2026-12-01T09:19:11.998Z",
           "required": true
         }
       ],
       "observations": {
-        "loadedAt": "2026-12-01T08:59:56.223Z"
+        "loadedAt": "2026-12-01T09:19:11.998Z"
       },
-      "durationMs": 368,
-      "at": "2026-12-01T09:00:38.172Z"
+      "durationMs": 379,
+      "at": "2026-12-01T09:20:46.832Z"
     },
     "security.headers": {
       "id": "security.headers",
@@ -2115,8 +2119,8 @@
         "nosniff": "nosniff",
         "referrer": "strict-origin-when-cross-origin"
       },
-      "durationMs": 353,
-      "at": "2026-12-01T09:00:38.613Z"
+      "durationMs": 338,
+      "at": "2026-12-01T09:20:47.252Z"
     },
     "security.session-cookie": {
       "id": "security.session-cookie",
@@ -2165,8 +2169,8 @@
         "authedStatus": 200,
         "afterPath": "/login"
       },
-      "durationMs": 2332,
-      "at": "2026-12-01T09:00:39.012Z"
+      "durationMs": 2522,
+      "at": "2026-12-01T09:20:47.634Z"
     },
     "edge.proxy-headers": {
       "id": "edge.proxy-headers",
@@ -2191,7 +2195,7 @@
           "name": "请求 ID",
           "ok": true,
           "expected": "存在",
-          "actual": "f8d33875-466c-4ddb-9d18-fb5282cfc5ee",
+          "actual": "47a6a6c3-777f-4c74-a88d-1574d88a2cdf",
           "required": true
         },
         {
@@ -2207,13 +2211,13 @@
           "hit": "hit",
           "path": "/api/echo",
           "runtime": "nodejs",
-          "requestId": "f8d33875-466c-4ddb-9d18-fb5282cfc5ee",
+          "requestId": "47a6a6c3-777f-4c74-a88d-1574d88a2cdf",
           "tenant": "initech",
           "variant": "b"
         }
       },
-      "durationMs": 352,
-      "at": "2026-12-01T09:00:41.423Z"
+      "durationMs": 344,
+      "at": "2026-12-01T09:20:50.234Z"
     },
     "edge.proxy-redirect": {
       "id": "edge.proxy-redirect",
@@ -2253,8 +2257,8 @@
         "redirected": true,
         "path": "/redirect/target"
       },
-      "durationMs": 350,
-      "at": "2026-12-01T09:00:41.817Z"
+      "durationMs": 386,
+      "at": "2026-12-01T09:20:50.629Z"
     },
     "edge.proxy-rewrite": {
       "id": "edge.proxy-rewrite",
@@ -2300,15 +2304,15 @@
           "query": {},
           "proxy": {
             "hit": "hit",
-            "requestId": "0f9d3b8f-0b15-404b-9eef-f6f20329f841",
+            "requestId": "f42e3067-2a03-4115-af2d-0854cec06a45",
             "tenant": "initech",
             "variant": "b"
           },
-          "timestamp": "2026-12-01T09:00:42.549Z"
+          "timestamp": "2026-12-01T09:20:51.418Z"
         }
       },
-      "durationMs": 547,
-      "at": "2026-12-01T09:00:42.225Z"
+      "durationMs": 427,
+      "at": "2026-12-01T09:20:51.064Z"
     },
     "edge.proxy-auth-gate": {
       "id": "edge.proxy-auth-gate",
@@ -2348,8 +2352,8 @@
         "redirected": true,
         "path": "/login"
       },
-      "durationMs": 869,
-      "at": "2026-12-01T09:00:42.815Z"
+      "durationMs": 1001,
+      "at": "2026-12-01T09:20:51.532Z"
     },
     "edge.proxy-matcher": {
       "id": "edge.proxy-matcher",
@@ -2381,13 +2385,13 @@
       "observations": {
         "proxyHeader": null
       },
-      "durationMs": 290,
-      "at": "2026-12-01T09:00:43.743Z"
+      "durationMs": 303,
+      "at": "2026-12-01T09:20:52.598Z"
     },
     "edge.geo-headers": {
       "id": "edge.geo-headers",
       "status": "pass",
-      "summary": "IP 43.132.141.31 / country HK",
+      "summary": "IP 43.132.141.15 / country HK",
       "checks": [
         {
           "name": "HTTP 状态",
@@ -2400,7 +2404,14 @@
           "name": "真实 IP",
           "ok": true,
           "expected": "IP 链存在",
-          "actual": "43.132.141.31",
+          "actual": "43.132.141.15",
+          "required": true
+        },
+        {
+          "name": "平台地理头",
+          "ok": true,
+          "expected": "Vercel 或 EdgeOne 地理头",
+          "actual": "HK",
           "required": true
         },
         {
@@ -2419,11 +2430,14 @@
         }
       ],
       "observations": {
-        "ip": "43.132.141.31",
+        "ip": "43.132.141.15",
         "country": "HK",
         "city": "Hong%20Kong",
+        "eoIp": "",
+        "edgeGeo": "",
+        "geoJson": "",
         "geoHeaders": {
-          "x-real-ip": "43.132.141.31",
+          "x-real-ip": "43.132.141.15",
           "x-vercel-ip-as-number": "132203",
           "x-vercel-ip-city": "Hong%20Kong",
           "x-vercel-ip-continent": "AS",
@@ -2434,8 +2448,8 @@
           "x-vercel-ip-timezone": "Asia/Hong_Kong"
         }
       },
-      "durationMs": 408,
-      "at": "2026-12-01T09:00:44.074Z"
+      "durationMs": 382,
+      "at": "2026-12-01T09:20:52.943Z"
     },
     "edge.request-tracing": {
       "id": "edge.request-tracing",
@@ -2452,7 +2466,7 @@
         {
           "name": "存在追踪头",
           "ok": true,
-          "expected": "x-vercel-id / eo-request-id / x-request-id / traceparent / x-amz-cf-id",
+          "expected": "x-vercel-id / eo-log-uuid / x-cube-request-id / x-scf-request-id / eo-request-id / x-request-id / traceparent / x-amz-cf-id",
           "actual": "x-vercel-id",
           "required": true
         },
@@ -2460,7 +2474,7 @@
           "name": "Vercel 追踪头",
           "ok": true,
           "expected": "x-vercel-id",
-          "actual": "hkg1::9j8rm-1796115644649-40ca7c8f3950",
+          "actual": "hkg1::pk4mj-1796116853507-0b913ccb2fb3",
           "required": false
         }
       ],
@@ -2469,11 +2483,11 @@
           "x-vercel-id"
         ],
         "values": {
-          "x-vercel-id": "hkg1::9j8rm-1796115644649-40ca7c8f3950"
+          "x-vercel-id": "hkg1::pk4mj-1796116853507-0b913ccb2fb3"
         }
       },
-      "durationMs": 373,
-      "at": "2026-12-01T09:00:44.524Z"
+      "durationMs": 436,
+      "at": "2026-12-01T09:20:53.373Z"
     },
     "edge.edge-runtime": {
       "id": "edge.edge-runtime",
@@ -2514,8 +2528,8 @@
         "region": "sin1",
         "country": "HK"
       },
-      "durationMs": 352,
-      "at": "2026-12-01T09:00:44.938Z"
+      "durationMs": 442,
+      "at": "2026-12-01T09:20:53.850Z"
     },
     "edge.ab-variant": {
       "id": "edge.ab-variant",
@@ -2555,8 +2569,8 @@
         "first": "b",
         "second": "b"
       },
-      "durationMs": 885,
-      "at": "2026-12-01T09:00:45.336Z"
+      "durationMs": 729,
+      "at": "2026-12-01T09:20:54.353Z"
     },
     "edge.tenant-resolution": {
       "id": "edge.tenant-resolution",
@@ -2589,8 +2603,8 @@
         "first": "globex",
         "second": "initech"
       },
-      "durationMs": 707,
-      "at": "2026-12-01T09:00:46.263Z"
+      "durationMs": 936,
+      "at": "2026-12-01T09:20:55.124Z"
     },
     "data.blob": {
       "id": "data.blob",
@@ -2603,10 +2617,10 @@
           "status": "skipped",
           "detail": "BLOB_READ_WRITE_TOKEN is not configured"
         },
-        "ms": 497
+        "ms": 1856
       },
-      "durationMs": 497,
-      "at": "2026-12-01T09:00:47.012Z"
+      "durationMs": 1856,
+      "at": "2026-12-01T09:20:56.139Z"
     },
     "data.kv": {
       "id": "data.kv",
@@ -2619,10 +2633,10 @@
           "status": "skipped",
           "detail": "KV_REST_API_URL / KV_REST_API_TOKEN is not configured"
         },
-        "ms": 461
+        "ms": 490
       },
-      "durationMs": 461,
-      "at": "2026-12-01T09:00:47.558Z"
+      "durationMs": 490,
+      "at": "2026-12-01T09:20:58.102Z"
     },
     "data.edge-config": {
       "id": "data.edge-config",
@@ -2635,10 +2649,10 @@
           "status": "skipped",
           "detail": "EDGE_CONFIG is not configured"
         },
-        "ms": 404
+        "ms": 481
       },
-      "durationMs": 404,
-      "at": "2026-12-01T09:00:48.074Z"
+      "durationMs": 482,
+      "at": "2026-12-01T09:20:58.634Z"
     },
     "data.postgres": {
       "id": "data.postgres",
@@ -2651,10 +2665,10 @@
           "status": "skipped",
           "detail": "POSTGRES_URL / DATABASE_URL is not configured"
         },
-        "ms": 812
+        "ms": 519
       },
-      "durationMs": 812,
-      "at": "2026-12-01T09:00:48.520Z"
+      "durationMs": 519,
+      "at": "2026-12-01T09:20:59.184Z"
     },
     "data.ai-gateway": {
       "id": "data.ai-gateway",
@@ -2667,10 +2681,10 @@
           "status": "skipped",
           "detail": "AI_GATEWAY_API_KEY is not configured"
         },
-        "ms": 399
+        "ms": 398
       },
       "durationMs": 399,
-      "at": "2026-12-01T09:00:49.434Z"
+      "at": "2026-12-01T09:20:59.784Z"
     },
     "data.flags": {
       "id": "data.flags",
@@ -2707,8 +2721,8 @@
         },
         "variant": "b"
       },
-      "durationMs": 406,
-      "at": "2026-12-01T09:00:49.891Z"
+      "durationMs": 394,
+      "at": "2026-12-01T09:21:00.234Z"
     }
   },
   "manual": {}
