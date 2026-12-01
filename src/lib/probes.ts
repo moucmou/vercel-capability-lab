@@ -433,15 +433,16 @@ const deliveryStaticPage: Runner = async () => {
   const stampB = attr(parseHtml(second.text), "[data-build-stamp]", "data-build-stamp");
   const cache = header(first.res, "x-vercel-cache");
   const nextCache = header(first.res, "x-nextjs-cache");
+  const edgeCache = header(first.res, "eo-cache-status");
   const checks = [
     check("HTTP 状态", first.res.status === 200, "200", first.res.status),
     check("构建戳存在", Boolean(stampA), "存在", stampA ?? "(none)"),
     check("两次一致", stampA === stampB, "相同构建戳", `${stampA} / ${stampB}`),
     check(
       "CDN/缓存标记",
-      Boolean(cache || nextCache),
+      Boolean(cache || nextCache || edgeCache),
       "存在缓存标记",
-      cache || nextCache || "(none)",
+      cache || nextCache || edgeCache || "(none)",
       false,
     ),
   ];
@@ -450,6 +451,7 @@ const deliveryStaticPage: Runner = async () => {
     stampB,
     xVercelCache: cache,
     xNextjsCache: nextCache,
+    edgeCache,
   });
 };
 
@@ -815,6 +817,9 @@ const renderIsr: Runner = async () => {
   const c = attr(parseHtml(third.text), "[data-isr-time]", "data-isr-time");
   const cache = header(first.res, "x-vercel-cache");
   const nextCache = header(first.res, "x-nextjs-cache");
+  const edgeCache = header(first.res, "eo-cache-status");
+  const age = header(first.res, "age");
+  const cacheControl = header(first.res, "cache-control");
   const checks = [
     check("HTTP 状态", first.res.status === 200, "200", first.res.status),
     check("ISR 时间戳", Boolean(a), "存在", a ?? "(none)"),
@@ -827,21 +832,28 @@ const renderIsr: Runner = async () => {
     check("失效后更新", c !== b, "第三次变化", `${b} → ${c}`),
     check(
       "缓存响应头",
-      Boolean(cache || nextCache),
-      "存在 x-vercel-cache/x-nextjs-cache",
-      cache || nextCache || "(none)",
+      Boolean(cache || nextCache || edgeCache),
+      "存在平台缓存标记",
+      cache || nextCache || edgeCache || "(none)",
       false,
     ),
   ];
-  return judge(checks, `ISR ${a} → ${b} → ${c}`, {
-    first: a,
-    second: b,
-    third: c,
-    cacheHitWithinWindow: a === b,
-    revalidateStatus: revalidate.res.status,
-    xVercelCache: cache,
-    xNextjsCache: nextCache,
-  });
+  return judge(
+    checks,
+    `ISR ${a} → ${b} → ${c}${edgeCache ? `（${edgeCache}${age ? `, age=${age}` : ""}）` : ""}`,
+    {
+      first: a,
+      second: b,
+      third: c,
+      cacheHitWithinWindow: a === b,
+      revalidateStatus: revalidate.res.status,
+      xVercelCache: cache,
+      xNextjsCache: nextCache,
+      edgeCache,
+      age,
+      cacheControl,
+    },
+  );
 };
 
 const cacheUnstableCache: Runner = async () => {
@@ -1966,16 +1978,26 @@ const edgeGeoHeaders: Runner = async () => {
     headers?: Record<string, string>;
   }>("/api/headers");
   const headers = json?.headers ?? {};
+  const eoIp = headers["eo-connecting-ip"] ?? "";
   const ip =
     headers["x-forwarded-for"] ??
     headers["x-real-ip"] ??
-    headers["eo-connecting-ip"] ??
+    eoIp ??
+    headers["clientip"] ??
     "";
   const country = headers["x-vercel-ip-country"] ?? "";
   const city = headers["x-vercel-ip-city"] ?? "";
+  const edgeGeo = headers["eo-connecting-geo"] ?? "";
+  const geoJson = headers["geo"] ?? "";
   const checks = [
     check("HTTP 状态", res.status === 200, "200", res.status),
     check("真实 IP", Boolean(ip), "IP 链存在", ip || "(none)"),
+    check(
+      "平台地理头",
+      Boolean(country || edgeGeo || geoJson),
+      "Vercel 或 EdgeOne 地理头",
+      country || edgeGeo || geoJson || "(none)",
+    ),
     check(
       "Vercel 国家头",
       Boolean(country),
@@ -1985,12 +2007,21 @@ const edgeGeoHeaders: Runner = async () => {
     ),
     check("Vercel 城市头", Boolean(city), "x-vercel-ip-city", city || "(none)", false),
   ];
-  return judge(checks, `IP ${ip || "?"} / country ${country || "?"}`, {
+  return judge(checks, `IP ${ip || "?"} / country ${country || edgeGeo || geoJson || "?"}`, {
     ip,
     country,
     city,
+    eoIp,
+    edgeGeo,
+    geoJson,
     geoHeaders: Object.fromEntries(
-      Object.entries(headers).filter(([key]) => key.includes("country") || key.includes("ip")),
+      Object.entries(headers).filter(
+        ([key]) =>
+          key.includes("country") ||
+          key.includes("ip") ||
+          key.includes("geo") ||
+          key === "clientip",
+      ),
     ),
   });
 };
@@ -2002,6 +2033,9 @@ const edgeRequestTracing: Runner = async () => {
   const headers = json?.headers ?? {};
   const candidates = [
     "x-vercel-id",
+    "eo-log-uuid",
+    "x-cube-request-id",
+    "x-scf-request-id",
     "eo-request-id",
     "x-request-id",
     "traceparent",
