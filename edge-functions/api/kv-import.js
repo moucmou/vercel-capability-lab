@@ -42,6 +42,31 @@ export default async function onRequest({ request }) {
     return json({ ok: false, error: "INVALID_JSON" }, 400);
   }
 
+  if (Array.isArray(body?.readKeys)) {
+    const values = [];
+    for (const key of body.readKeys.slice(0, 100)) {
+      if (typeof key !== "string" || key.length === 0 || key.length > 512) {
+        values.push({ key: key ?? null, error: "INVALID_KEY" });
+        continue;
+      }
+      values.push({ key, value: await kv.get(key) });
+    }
+    return json({ ok: true, values });
+  }
+
+  if (Array.isArray(body?.deleteKeys)) {
+    const results = [];
+    for (const key of body.deleteKeys.slice(0, 100)) {
+      if (typeof key !== "string" || key.length === 0 || key.length > 512) {
+        results.push({ key: key ?? null, ok: false, error: "INVALID_KEY" });
+        continue;
+      }
+      await kv.delete(key);
+      results.push({ key, ok: (await kv.get(key)) === null });
+    }
+    return json({ ok: results.every((item) => item.ok), results });
+  }
+
   const entries = Array.isArray(body?.entries) ? body.entries : [];
   if (entries.length === 0 || entries.length > 100) {
     return json({ ok: false, error: "INVALID_BATCH" }, 400);
